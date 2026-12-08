@@ -166,7 +166,7 @@ I am a Computer Science student passionate about transforming data into meaningf
 </td>
 <td width="50%" valign="top">
 
-### 📈 [DemandIQ: Demand Forecasting Platform](https://github.com/Sahilmore469/DemandIQ)
+### 📈 [DemandIQ: Demand Forecasting Platform]
 
 ![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=ffdd54)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0d1117?style=flat-square&logo=fastapi&logoColor=009688)
@@ -179,7 +179,7 @@ I am a Computer Science student passionate about transforming data into meaningf
 - **6 ML models** compared: CatBoost, XGBoost, Random Forest, Linear Regression, Decision Tree, KNN
 - True **recursive multi-day forecasting** with lag and rolling-mean features
 - Interactive dashboards, seasonality analysis, model leaderboard and CSV exports
-- 🔗 [Live Demo](https://demand-iq-nine.vercel.app/) · [Source Code](https://github.com/Sahilmore469/DemandIQ)
+
 
 </td>
 </tr>
