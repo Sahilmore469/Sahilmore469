@@ -248,21 +248,18 @@ I am a Computer Science student passionate about transforming data into meaningf
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Sahilmore469&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00e5c3&icon_color=00b4d8&text_color=c9d1d9&ring_color=00e5c3&count_private=true"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sahilmore469&layout=compact&hide_border=true&bg_color=0d1117&title_color=00e5c3&text_color=c9d1d9"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Sahilmore469&theme=nord_dark"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Sahilmore469&theme=nord_dark"/>
+
+<br/>
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Sahilmore469&theme=nord_dark"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Sahilmore469&theme=nord_dark&utcOffset=5"/>
 
 <br/><br/>
 
 <img width="70%" src="https://streak-stats.demolab.com?user=Sahilmore469&background=0d1117&ring=00e5c3&fire=ff9f1c&currStreakLabel=00e5c3&currStreakNum=ffffff&sideLabels=c9d1d9&sideNums=ffffff&dates=8b949e&stroke=30363d&border=30363d"/>
 
-</div>
-
-<br/>
-
-## 📈 Contribution Activity
-
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sahilmore469&theme=react-dark&bg_color=0d1117&hide_border=true&area=true&color=00e5c3&line=00e5c3&point_color=ffffff&area_color=00e5c3" width="95%"/>
 </div>
 
 <br/>
