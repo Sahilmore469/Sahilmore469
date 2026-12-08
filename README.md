@@ -278,13 +278,6 @@ I am a Computer Science student passionate about transforming data into meaningf
 
 <br/>
 
-## 🏆 GitHub Trophies
-
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=Sahilmore469&theme=onedark&no-frame=true&no-bg=true&margin-w=4&row=1" width="95%"/>
-</div>
-
-<br/>
 
 ## 💭 Developer Quote
 
