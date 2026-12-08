@@ -1,25 +1,25 @@
 <div align="center">
 
 <!-- Capsule Header -->
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,45:0b3d4a,100:00e5c3&height=260&section=header&text=Sahil%20More&fontSize=72&fontColor=ffffff&fontAlignY=38&desc=Data%20Science%20%7C%20Machine%20Learning%20%7C%20Full%20Stack&descSize=20&descAlignY=60&descColor=7ffcec&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:16161e,45:3b2a6e,100:bb9af7&height=260&section=header&text=Sahil%20More&fontSize=72&fontColor=ffffff&fontAlignY=38&desc=Data%20Science%20%7C%20Machine%20Learning%20%7C%20Full%20Stack&descSize=20&descAlignY=60&descColor=c0caf5&animation=fadeIn" width="100%"/>
 
 <!-- Animated Typing -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00E5C3&center=true&vCenter=true&width=700&lines=Data+Science+%26+Machine+Learning+%F0%9F%A4%96;Data+Analytics+%26+Visualization+%F0%9F%93%8A;Full-Stack+Developer+%F0%9F%8C%90;Docker+%26+AWS+Cloud+Explorer+%E2%98%81%EF%B8%8F;Python+%7C+SQL+%7C+Machine+Learning;Building+Projects+That+Solve+Real+Problems+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=bb9af7&center=true&vCenter=true&width=700&lines=Data+Science+%26+Machine+Learning+%F0%9F%A4%96;Data+Analytics+%26+Visualization+%F0%9F%93%8A;Full-Stack+Developer+%F0%9F%8C%90;Docker+%26+AWS+Cloud+Explorer+%E2%98%81%EF%B8%8F;Python+%7C+SQL+%7C+Machine+Learning;Building+Projects+That+Solve+Real+Problems+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=Sahilmore469&style=for-the-badge&color=00e5c3&labelColor=0d1117&label=PROFILE+VIEWS" />
+<img src="https://komarev.com/ghpvc/?username=Sahilmore469&style=for-the-badge&color=bb9af7&labelColor=1a1b26&label=PROFILE+VIEWS" />
 &nbsp;
-<img src="https://img.shields.io/github/followers/Sahilmore469?style=for-the-badge&color=00e5c3&labelColor=0d1117&label=FOLLOWERS" />
+<img src="https://img.shields.io/github/followers/Sahilmore469?style=for-the-badge&color=bb9af7&labelColor=1a1b26&label=FOLLOWERS" />
 &nbsp;
-<img src="https://img.shields.io/github/stars/Sahilmore469?style=for-the-badge&color=00e5c3&labelColor=0d1117&label=TOTAL+STARS" />
+<img src="https://img.shields.io/github/stars/Sahilmore469?style=for-the-badge&color=bb9af7&labelColor=1a1b26&label=TOTAL+STARS" />
 
 <br/><br/>
 
 [![LinkedIn](https://img.shields.io/badge/Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sahilmore45)
-[![GitHub](https://img.shields.io/badge/Follow_Me-0d1117?style=for-the-badge&logo=github&logoColor=00e5c3)](https://github.com/Sahilmore469)
+[![GitHub](https://img.shields.io/badge/Follow_Me-1a1b26?style=for-the-badge&logo=github&logoColor=bb9af7)](https://github.com/Sahilmore469)
 
 </div>
 
@@ -153,10 +153,10 @@ I am a Computer Science student passionate about transforming data into meaningf
 
 ### ⚡ Smart Energy Waste & Anomaly Detection
 
-![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=ffdd54)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-0d1117?style=flat-square&logo=scikit-learn&logoColor=F7931E)
-![Streamlit](https://img.shields.io/badge/Streamlit-0d1117?style=flat-square&logo=streamlit&logoColor=FF4B4B)
-![MongoDB](https://img.shields.io/badge/MongoDB-0d1117?style=flat-square&logo=mongodb&logoColor=4ea94b)
+![Python](https://img.shields.io/badge/Python-1a1b26?style=flat-square&logo=python&logoColor=ffdd54)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-1a1b26?style=flat-square&logo=scikit-learn&logoColor=F7931E)
+![Streamlit](https://img.shields.io/badge/Streamlit-1a1b26?style=flat-square&logo=streamlit&logoColor=FF4B4B)
+![MongoDB](https://img.shields.io/badge/MongoDB-1a1b26?style=flat-square&logo=mongodb&logoColor=4ea94b)
 
 - ML-powered system to identify unusual energy consumption patterns
 - **Isolation Forest** for anomaly detection
@@ -168,18 +168,17 @@ I am a Computer Science student passionate about transforming data into meaningf
 
 ### 📈 DemandIQ: Demand Forecasting Platform
 
-![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=ffdd54)
-![FastAPI](https://img.shields.io/badge/FastAPI-0d1117?style=flat-square&logo=fastapi&logoColor=009688)
-![React](https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=61DAFB)
-![XGBoost](https://img.shields.io/badge/XGBoost-0d1117?style=flat-square&logoColor=189AB4)
-![CatBoost](https://img.shields.io/badge/CatBoost-0d1117?style=flat-square&logoColor=FFCC00)
-![Docker](https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker&logoColor=2496ED)
+![Python](https://img.shields.io/badge/Python-1a1b26?style=flat-square&logo=python&logoColor=ffdd54)
+![FastAPI](https://img.shields.io/badge/FastAPI-1a1b26?style=flat-square&logo=fastapi&logoColor=009688)
+![React](https://img.shields.io/badge/React-1a1b26?style=flat-square&logo=react&logoColor=61DAFB)
+![XGBoost](https://img.shields.io/badge/XGBoost-1a1b26?style=flat-square&logoColor=189AB4)
+![CatBoost](https://img.shields.io/badge/CatBoost-1a1b26?style=flat-square&logoColor=FFCC00)
+![Docker](https://img.shields.io/badge/Docker-1a1b26?style=flat-square&logo=docker&logoColor=2496ED)
 
 - Full-stack platform forecasting daily retail demand for **30 SKUs** (UCI Online Retail, 10,380 records)
 - **6 ML models** compared: CatBoost, XGBoost, Random Forest, Linear Regression, Decision Tree, KNN
 - True **recursive multi-day forecasting** with lag and rolling-mean features
 - Interactive dashboards, seasonality analysis, model leaderboard and CSV exports
-
 
 </td>
 </tr>
@@ -188,9 +187,9 @@ I am a Computer Science student passionate about transforming data into meaningf
 
 ### 🛡️ Cyberthreat Intelligence Dashboard
 
-![Power BI](https://img.shields.io/badge/Power_BI-0d1117?style=flat-square&logo=powerbi&logoColor=F2C811)
-![DAX](https://img.shields.io/badge/DAX-0d1117?style=flat-square&logoColor=white)
-![Data Viz](https://img.shields.io/badge/Data_Visualization-0d1117?style=flat-square&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-1a1b26?style=flat-square&logo=powerbi&logoColor=F2C811)
+![DAX](https://img.shields.io/badge/DAX-1a1b26?style=flat-square&logoColor=white)
+![Data Viz](https://img.shields.io/badge/Data_Visualization-1a1b26?style=flat-square&logoColor=white)
 
 - Analyzed cybersecurity incidents across multiple countries
 - Worked with **3,000+ incident records** covering 2015–2024
@@ -202,11 +201,11 @@ I am a Computer Science student passionate about transforming data into meaningf
 
 ### 🩺 Medical RAG Chatbot
 
-![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=ffdd54)
-![FastAPI](https://img.shields.io/badge/FastAPI-0d1117?style=flat-square&logo=fastapi&logoColor=009688)
-![Streamlit](https://img.shields.io/badge/Streamlit-0d1117?style=flat-square&logo=streamlit&logoColor=FF4B4B)
-![FAISS](https://img.shields.io/badge/FAISS-0d1117?style=flat-square&logo=meta&logoColor=0467DF)
-![Groq](https://img.shields.io/badge/Groq-0d1117?style=flat-square&logoColor=F55036)
+![Python](https://img.shields.io/badge/Python-1a1b26?style=flat-square&logo=python&logoColor=ffdd54)
+![FastAPI](https://img.shields.io/badge/FastAPI-1a1b26?style=flat-square&logo=fastapi&logoColor=009688)
+![Streamlit](https://img.shields.io/badge/Streamlit-1a1b26?style=flat-square&logo=streamlit&logoColor=FF4B4B)
+![FAISS](https://img.shields.io/badge/FAISS-1a1b26?style=flat-square&logo=meta&logoColor=0467DF)
+![Groq](https://img.shields.io/badge/Groq-1a1b26?style=flat-square&logoColor=F55036)
 
 - Retrieval-augmented question-answering application
 - Semantic search and document retrieval with **Sentence Transformers + FAISS**
@@ -248,17 +247,17 @@ I am a Computer Science student passionate about transforming data into meaningf
 
 <div align="center">
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Sahilmore469&theme=nord_dark"/>
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Sahilmore469&theme=nord_dark"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Sahilmore469&theme=tokyonight"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Sahilmore469&theme=tokyonight"/>
 
 <br/>
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Sahilmore469&theme=nord_dark"/>
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Sahilmore469&theme=nord_dark&utcOffset=5"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Sahilmore469&theme=tokyonight"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Sahilmore469&theme=tokyonight&utcOffset=5"/>
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=Sahilmore469&background=0d1117&ring=00e5c3&fire=ff9f1c&currStreakLabel=00e5c3&currStreakNum=ffffff&sideLabels=c9d1d9&sideNums=ffffff&dates=8b949e&stroke=30363d&border=30363d"/>
+<img width="70%" src="https://streak-stats.demolab.com?user=Sahilmore469&background=1a1b26&ring=bb9af7&fire=ff9e64&currStreakLabel=bb9af7&currStreakNum=ffffff&sideLabels=c0caf5&sideNums=ffffff&dates=565f89&stroke=414868&border=414868"/>
 
 </div>
 
@@ -278,11 +277,10 @@ I am a Computer Science student passionate about transforming data into meaningf
 
 <br/>
 
-
 ## 💭 Developer Quote
 
 <div align="center">
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" width="90%"/>
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" width="90%"/>
 </div>
 
 <br/>
@@ -294,7 +292,7 @@ I am a Computer Science student passionate about transforming data into meaningf
 I'm always interested in connecting with developers, exploring opportunities, collaborating on projects and learning new technologies.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sahilmore45)
-[![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=00e5c3)](https://github.com/Sahilmore469)
+[![GitHub](https://img.shields.io/badge/GitHub-1a1b26?style=for-the-badge&logo=github&logoColor=bb9af7)](https://github.com/Sahilmore469)
 
 </div>
 
@@ -302,7 +300,7 @@ I'm always interested in connecting with developers, exploring opportunities, co
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00e5c3,50:0b3d4a,100:0d1117&height=120&section=footer&text=Thanks%20for%20visiting!&fontSize=25&fontColor=7ffcec&fontAlignY=65&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:bb9af7,50:3b2a6e,100:16161e&height=120&section=footer&text=Thanks%20for%20visiting!&fontSize=25&fontColor=c0caf5&fontAlignY=65&animation=fadeIn" width="100%"/>
 
 **⭐ If you like my work, consider giving my repositories a star!**
 
